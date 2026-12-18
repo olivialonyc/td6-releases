@@ -1,0 +1,22 @@
+{
+  "name": "TD6",
+  "slug": "td6",
+  "packageName": "com.tinkercraft.td6",
+  "version": "1.0.0",
+  "category": "games",
+  "price": "1.99",
+  "icon": "\ud83e\ude96",
+  "iconImage": "icon.png",
+  "description": "Command M2 .50-cal bunkers, 81mm mortars, M777 howitzers, TOW anti-tank missiles, and Stinger SAM batteries against combined-arms waves. Full standalone native Android app.",
+  "distribution": "private_release_gated",
+  "releaseTag": "v1.0.0",
+  "binaryName": "td6.apk",
+  "ownerEmailSha256": "d260a27a61f2ae583b08298bd26d154d4514209e78585a48dd5b1eff8a7c5eee",
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png",
+    "screenshots/4.png",
+    "screenshots/5.png"
+  ]
+}
